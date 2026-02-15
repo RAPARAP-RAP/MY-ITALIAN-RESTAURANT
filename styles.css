@@ -1,0 +1,375 @@
+/*home css*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial;
+    line-height: 1.6;
+    font-size: larger;
+    background-color: #29394b;
+    min-height: 200vh;
+    color: white; /* Changed to white */
+
+}
+
+nav {
+    text-align: center;
+    padding: 1.rem;
+    background-color: #162127;
+    margin-left: 480px;
+    margin-right: 480px;
+    border-radius: 5px;
+    
+}
+
+nav a {
+    color: white; /* Changed to white */
+    text-decoration: none;
+    margin-right: 1rem;
+}
+
+nav a:hover {
+    color: white; /* Changed to white */
+}
+
+
+.top-heading {
+    color: white; /* Changed to white */
+    margin: 2rem;
+    text-align: center;
+    font-size: 40px;
+}
+
+
+
+.second-heading {
+    color: white; /* Changed to white */
+    margin: 2rem;
+    text-align: center;
+    background-color: transparent;
+    border-radius: 1.5px;
+    padding: 20px;
+
+}
+
+p {
+    text-align: center;
+    margin: 1rem;
+    color: white; /* Changed to white */
+}
+
+.p1 {
+    text-align: center;
+    font-weight: bolder;
+    font-size: 25px;
+    color: white; /* Changed to white */
+}
+
+/* hero part css*/
+.hero {
+    background-color: #2d2d2d;
+    color: white; /* Changed to white */
+    text-align: center;
+    padding: 4rem 2rem;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: white; /* Changed to white */
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    color: white; /* Changed to white */
+}
+
+/* Button styling */
+.btn {
+    color: #ffffff; /* Changed to white */
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+    background-color: 3e3e3e;
+    font-size: xx-large;
+    font-weight: bolder;
+    border: 4px solid #29394b;
+}
+
+.btn1 {
+    color: white; /* Changed to white */
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+    
+    
+}
+
+
+.btn:hover {
+    background-color: #29394b;
+    color: white; /* Changed to white */
+}
+
+.btn1:hover {
+    background-color: #0C1519;
+    color: white; /* Changed to white */
+    background-color: #2d2d2d;
+
+}
+
+/* Container for centering content */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* About section */
+.about {
+    padding: 4rem 0;
+    background-color: #162127;
+}
+
+.about h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: white; /* Changed to white */
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+}
+
+.about-text p {
+    text-align: left;
+    margin-bottom: 1rem;
+    color: white; /* Changed to white */
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+
+/* Specials section */
+.specials {
+    background-color: #0C1519;
+    padding: 4rem 0;
+    border-radius: 15px;
+    margin-top: 15px;
+}
+
+.specials h2 {
+    text-align: center;
+    margin-bottom: 3rem;
+    color: white; /* Changed to white */
+}
+
+.specials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.special-item {
+    background: #3A3534;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.special-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.special-item h3 {
+    padding: 1rem 1rem 0.5rem;
+    color: white; /* Changed to white */
+}
+
+.special-item p {
+    padding: 0 1rem;
+    text-align: left;
+    color: white; /* Changed to white */
+}
+
+.special-item .price {
+    display: block;
+    padding: 1rem;
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: white; /* Changed to white */
+}
+
+/* Footer */
+footer {
+    background-color: #0C1519;
+    color: white; /* Changed to white */
+    padding: 3rem 0 2rem;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.footer-section h3 {
+    margin-bottom: 1rem;
+    color: white; /* Changed to white */
+}
+
+.footer-section p {
+    text-align: middle;
+    color: white; /* Changed to white */
+    line-height: 1.8;
+}
+
+.copyright {
+    text-align: center;
+    color: white; /* Changed to white */
+    padding-top: 2rem;
+    border-top: 1px solid #34495e;
+}
+
+
+
+/* Menu page specific styles */
+.menu-header {
+    background-color: #34495e;
+    color: white;
+    text-align: center;
+    padding: 3rem 2rem;
+}
+
+.menu-header h1 {
+    color: white;
+    font-size: 2.5rem;
+}
+
+.menu-section {
+    padding: 3rem 0;
+    background-color: #2d2d2d;
+}
+
+.menu-section h2 {
+    color: #ffffff;
+    border-bottom: 2px solid #e74c3c;
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.menu-items {
+    margin-bottom: 3rem;
+}
+
+.menu-item {
+    margin-bottom: 1.5rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid #eee;
+}
+
+.item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.5rem;
+}
+
+.item-header h3 {
+    color: #ffffff;
+    margin: 0;
+}
+
+.menu-item p {
+    text-align: left;
+    color: #ffffff;
+    margin: 0;
+}
+
+
+/* Reservation page styles */
+.reservation-header {
+    background-color: #34495e;
+    color: white;
+    text-align: center;
+    padding: 3rem 2rem;
+}
+
+.reservation-header h1 {
+    color: white;
+    font-size: 2.5rem;
+}
+
+.reservation-form {
+    padding: 3rem 0;
+    background-color: #2d2d2d; /* Example: Semi-transparent white */
+    border-radius: 30px; /* Optional: Round the corners */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2); /* Optional: Add a subtle shadow */
+    padding-left: 30px;
+    padding-right: 30px;
+    margin-left: 370px;
+    margin-right: 370px;
+}
+
+form {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+    color: #fcfeff;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+}
+
+form .btn {
+    width: 100%;
+    padding: 1rem;
+    font-size: 1.1rem;
+    background-color: #0C1519;
+    border-color: #0C1519;
+}
+
+.form .btn:hover{
+    color: #eee;
+    background-color: #2d2d2d;
+}
+
+.footer-section {
+    text-align: center;
+}
